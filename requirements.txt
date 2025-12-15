@@ -1,0 +1,23 @@
+# Image & PDF Processing
+numpy<2.0.0
+opencv-python
+pdf2image
+scikit-image
+Pillow
+
+# Deep Learning (Segmentation)
+torch
+torchvision
+segmentation-models-pytorch
+
+# OCR
+easyocr
+
+# Spatial Math & Interpolation
+scipy
+PyKrige
+shapely
+
+# 3D Mesh Generation
+trimesh
+open3d
