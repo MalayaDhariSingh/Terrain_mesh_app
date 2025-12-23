@@ -1,4 +1,9 @@
 🏔️ Terra-Former: 2D Topo to 3D Construction Estimator
+
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/9a8915fc-edae-4d12-be43-03bdfa91ab0b" />
+
+https://www.linkedin.com/posts/malaya-dhari-singh-888490395_constructiontech-civilengineering-ai-activity-7406364764257390593-DAIJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGERnegB1fHyhvLvuQDIzP-3asKbDMbHG6Q
+
 Terra-Former is an AI-powered engineering tool that converts 2D topographic maps (PDFs, Blueprints, Images) into interactive 3D terrain models. Beyond simple visualization, it serves as a construction estimation workbench, allowing engineers to calculate "Cut & Fill" volumes, analyze drainage patterns, and export models for CAD/BIM software.
 
 🚀 Key Features
